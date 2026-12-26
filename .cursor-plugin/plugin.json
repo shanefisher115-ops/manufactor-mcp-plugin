@@ -1,0 +1,22 @@
+{
+  "name": "manufactor",
+  "version": "1.0.0",
+  "description": "Blueprint preflight for fab shops: 83 print checks with quoted evidence, blockers, clarification questions, and a quotability verdict before pricing. Never approves.",
+  "author": {
+    "name": "Shane Fisher",
+    "email": "shane@primordialorigin.com"
+  },
+  "homepage": "https://manufactor.primordialorigin.com/developers",
+  "repository": "https://github.com/shanefisher115-ops/manufactor-mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "manufacturing",
+    "fabrication",
+    "blueprint",
+    "preflight",
+    "mcp",
+    "sheet-metal"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": "mcp.json"
+}

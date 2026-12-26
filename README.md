@@ -1,0 +1,64 @@
+# Manufactor MCP Plugin
+
+Blueprint preflight for fab shops.
+
+Manufactor runs **83 print checks** on uploaded drawings in the full product, backed by 200+ enforced rules across quoting, DFM notebook rules, standards packs, and release gates. It surfaces findings with quoted evidence, names blockers and clarification questions, and gives a quotability verdict before pricing.
+
+It never approves. It never assumes missing material or specifications. It never invents requirements.
+
+## What this public plugin connects to
+
+This repository is a public plugin and MCP listing pack. It does not contain the private Manufactor engine.
+
+It points MCP clients at the no-auth samples endpoint:
+
+```text
+https://manufactor.primordialorigin.com/api/v1/mcp/samples
+```
+
+Transport: Streamable HTTP. Authentication: none for samples, check list, and synthetic print notes.
+
+Tools exposed by the samples endpoint:
+
+- `manufactor_analyze_sample`
+- `manufactor_list_checks`
+- `manufactor_preflight_print_notes`
+
+Real customer prints stay gated outside the samples endpoint. Do not paste confidential customer drawings into print notes.
+
+## Install in an MCP client
+
+Add this remote MCP server:
+
+```json
+{
+  "mcpServers": {
+    "manufactor": {
+      "url": "https://manufactor.primordialorigin.com/api/v1/mcp/samples",
+      "transport": "streamable-http"
+    }
+  }
+}
+```
+
+## Try it
+
+Ask your agent:
+
+- Run the Manufactor missing-material sample and show the blocker and clarification question.
+- Look up Manufactor check 1 and show its severity.
+- Preflight these synthetic bracket notes and draft the customer clarification email. Do not send it.
+- List how many Manufactor print checks there are.
+
+## Links
+
+- Website: https://manufactor.primordialorigin.com/
+- Developers: https://manufactor.primordialorigin.com/developers
+- Support: https://manufactor.primordialorigin.com/support
+- Privacy: https://manufactor.primordialorigin.com/privacy
+- Terms: https://manufactor.primordialorigin.com/terms
+- Official MCP Registry: `com.primordialorigin/manufactor`
+
+## License
+
+MIT for this listing pack only. The Manufactor service and private engine are not open source under this repository.
