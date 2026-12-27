@@ -1,0 +1,10 @@
+{
+  "name": "manufactor",
+  "version": "1.0.0",
+  "description": "Blueprint preflight samples, check list, and synthetic print notes for fabrication shops. Never approves.",
+  "mcpServers": {
+    "manufactor": {
+      "httpUrl": "https://manufactor.primordialorigin.com/api/v1/mcp/samples"
+    }
+  }
+}
