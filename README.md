@@ -35,7 +35,7 @@ Add this remote MCP server:
   "mcpServers": {
     "manufactor": {
       "url": "https://manufactor.primordialorigin.com/api/v1/mcp/samples",
-      "transport": "streamable-http"
+      "type": "streamableHttp"
     }
   }
 }

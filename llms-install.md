@@ -9,7 +9,7 @@ Add this server to the MCP settings:
   "mcpServers": {
     "manufactor": {
       "url": "https://manufactor.primordialorigin.com/api/v1/mcp/samples",
-      "transport": "streamable-http",
+      "type": "streamableHttp",
       "disabled": false,
       "autoApprove": []
     }
