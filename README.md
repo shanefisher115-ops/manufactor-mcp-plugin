@@ -1,5 +1,7 @@
 # Manufactor MCP Plugin
 
+[![Manufactor MCP connector](https://glama.ai/mcp/connectors/com.primordialorigin/manufactor/badges/score.svg)](https://glama.ai/mcp/connectors/com.primordialorigin/manufactor)
+
 Blueprint preflight for fab shops.
 
 Manufactor runs **83 print checks** on uploaded drawings in the full product, backed by 200+ enforced rules across quoting, DFM notebook rules, standards packs, and release gates. It surfaces findings with quoted evidence, names blockers and clarification questions, and gives a quotability verdict before pricing.
