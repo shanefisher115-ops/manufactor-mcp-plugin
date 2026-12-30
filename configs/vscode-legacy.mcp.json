@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "manufactor": {
+      "type": "http",
+      "url": "https://manufactor.primordialorigin.com/api/v1/mcp/samples"
+    }
+  }
+}

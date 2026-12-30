@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "manufactor": {
+      "type": "remote",
+      "url": "https://manufactor.primordialorigin.com/api/v1/mcp/samples",
+      "enabled": true
+    }
+  }
+}
